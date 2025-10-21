@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+
+</head>
+<body>
+    <h1>forms in html</h1>
+    <form action="/submit.php">
+        <div>
+        <label for="name">Name</label>
+        <input id="name" type="text"  placeholder="enter your name">
+        </div>
+        <div>
+            <label for="phone"> Phone</label>
+            <input id="phone" type="phone"  placeholder="enter your phone">
+        </div>
+        <div>
+            <label for="password"> Password</label>
+            <input id="password" type="password"  placeholder="enter your password">
+
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <select  id="gender" required>
+                <option value="" disabled selected>select gender</option>
+                <option value="male">Male</option>
+                <option value=" female">Female</option>     
+
+        </div>
+
+        <div>
+            <p>subscription</p>
+            <input id="basic" type="radio" name="subscription" value="basic">
+            <label for="basic">Basic</label>
+            <input id="premium" type="radio" name="subscription" value="premium">
+            <label for="premium">Premium</label>    
+             <!-- yahan pe dono ke name subscription same hai isliye ek hi select hoga -->
+        </div>
+<div>
+    <input type="checkbox" id="agree">
+    <label for="agree">I agree to the terms and conditions</label>
+</div>
+<div>
+    <label for="comments">Comments</label>
+    <textarea id="comments" placeholder="enter your comments"></textarea>
+</div>
+    </form>
+
+</body>
+</html>
+ 
+<!-- ye jo label for=" yahan pe likh rahe hai ye input ke id se match karna chahiye
+ye jo form ka action hai ye us file ka naam hai jahan pe data jayega"   --!!thank you copilot      -->
